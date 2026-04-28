@@ -1,34 +1,33 @@
 # UMTAS Project Wiki
 
-> **COS301 Software Engineering – 2026 Vigil Capstone Team**
+> **Team Vigil - UMTAS - User Management and Task Automation System**
 
-Welcome to the official wiki for the **UMTAS** project. Use the sidebar to navigate between sections, or browse the table of contents below.
-
----
-
-## Table of Contents
-
-### 🧰 Developer Guides
-
-- [Repo Setup Guide](developer-guides/Repo-Setup-Guide)  
-  How to bootstrap your local development environment using the monorepo.
-
-- [Server Setup Guide](developer-guides/Server-Setup-Guide)  
-  Initial server hardening steps and our GitOps / Infrastructure as Code philosophy.
+Welcome to the official wiki for the **UMTAS** project. This documentation serves as the single source of truth for our requirements, design, and development processes for COS 301.
 
 ---
 
-### 📐 Diagrams
+## 📑 Navigation
 
-- [Diagrams](diagrams/README)  
-  Architecture, deployment, and system diagrams for the UMTAS project.
+### 📋 [Management](management/Team-Profiles)
+*   **Team:** [Profiles & LinkedIn](management/Team-Profiles)
+*   **Governance:** [Branching Strategy](management/Branching-Strategy)
+*   **Logs:** [Stand-up Minutes](management/meeting-minutes/Internal-Standups) | [Client Minutes](management/meeting-minutes/Client-Meetings)
+
+### 📄 [Technical Specifications](technical-specs/SRS)
+*   **Requirements:** [Software Requirements Specification (SRS)](technical-specs/SRS)
+*   **Design:** [Architecture & Quality Requirements](technical-specs/Architecture)
+*   **Interfaces:** [API Service Contracts](technical-specs/API-Contracts)
+
+### 🎨 [Design & UX](design/Brand-Style-Guide)
+*   **Branding:** [Brand Style Guide](design/Brand-Style-Guide)
+*   **Layout:** [Wireframes & Navigation Flow](design/Wireframes)
+
+### 🧰 [Developer Resources](developer-guides/Repo-Setup-Guide)
+*   **Setup:** [Repo Guide](developer-guides/Repo-Setup-Guide) | [Server Guide](developer-guides/Server-Setup-Guide)
+*   **Visuals:** [Diagram Repository](diagrams/README)
 
 ---
 
-### 📄 COS301 Templates
-
-- [Software Requirements Specification (SRS)](cos301-templates/SRS-Template)  
-  COS301 Mini Project Phase 1 – living SRS document with all required sections.
-
-- [Software Architecture Requirements and Design Specifications](cos301-templates/Architecture-Template)  
-  COS301 Mini Project – living architecture document covering quality requirements and component breakdowns.
+## 🎯 Demo 1 Status
+*   **Status:** In Progress
+*   **Next Milestone:** Demo 1 (22nd May 2026)
