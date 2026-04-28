@@ -5,21 +5,6 @@ _24 Apr 2026_
 
 ---
 
-## Table of Contents
-
-- [Initial Hardening](#initial-hardening)
-  - [SSH Port Remapping](#ssh-port-remapping)
-  - [Key-Only Auth](#key-only-auth)
-  - [Enable UFW](#enable-ufw)
-  - [Docker Engine](#docker-engine)
-  - [Repository Prep](#repository-prep)
-- [Server Philosophy → GitOps / Infrastructure As Code](#server-philosophy--gitops--infrastructure-as-code)
-  - [Networking & Routing](#networking--routing)
-  - [Monitoring & Observability](#monitoring--observability)
-  - [Automated Maintenance](#automated-maintenance)
-
----
-
 ## Initial Hardening
 
 Before we installed any services, we ensured that all entry points were secure.

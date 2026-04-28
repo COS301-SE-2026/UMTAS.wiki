@@ -5,18 +5,6 @@ _24 Apr 2026_
 
 ---
 
-## Table of Contents
-
-- [Purpose](#purpose)
-  - [Our Approach to the Ideal Developer Experience Monorepo](#our-approach-to-the-ideal-developer-experience-monorepo)
-- [The Motivation: "One Command For Them All"](#the-motivation-one-command-for-them-all)
-  - [A: Bootstrap a New Dev](#a-bootstrap-a-new-dev)
-  - [B: Ready To Dev](#b-ready-to-dev)
-  - [C: Alternative & Deployment Modes](#c-alternative--deployment-modes)
-  - [Testing and CI](#testing-and-ci)
-
----
-
 ## Purpose
 
 This guide serves as a repo setup guide for the **2026 Vigil Capstone Team**, specifically for the UMTAS Project.
