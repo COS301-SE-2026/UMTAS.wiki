@@ -60,6 +60,8 @@ Team Vigil comprises five University of Pretoria Computer Science students with 
 *   **GitHub:** [jcoet-gh](https://github.com/jcoet-gh)
 *   **Bio:** Third-year Computer Science student and Software Developer Intern at Tyto Insights (Skunkworks division). As Frontend Lead, Johan manages the Next.js ecosystem, focusing on responsive component architecture and intuitive user experience. His background in full-stack development allows him to bridge complex system logic with the interface, ensuring that the heavy data requirements of the UMTAS platform are presented through a high-performance, accessible dashboard.
 
+
+
 </td>
 </tr>
 </table>
