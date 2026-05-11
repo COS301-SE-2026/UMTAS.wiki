@@ -86,7 +86,7 @@ While **`B: Ready to Dev`** is the best option for local development, we do stil
 
 ### Testing and CI
 
-1. **Unit & Integration:** Powered by Vitest.
+1. **Unit & Integration:** Powered by Jest.
 2. **E2E:** Powered by Playwright.
 3. **Pre-commit Hooks:** Powered by Husky + Lint Staged.
 4. **Local CI:** We simulate the CI on GitHub locally using `act`.

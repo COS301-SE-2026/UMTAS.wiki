@@ -1,6 +1,15 @@
-# UMTAS Project Wiki
+<p align="center">
+  <img src="assets/images/VigilOWL.png" width="150" alt="Team Vigil Logo">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/images/Tyto_Small.jpeg" width="150" alt="Tyto Insights Logo">
+</p>
 
-> **Team Vigil - UMTAS - User Management and Task Automation System**
+<h1 align="center">UMTAS Project Wiki</h1>
+<h3 align="center">Team Vigil - UMTAS - User Management and Task Automation System</h3>
+
+<p align="center">
+  <img src="assets/images/tyto_insights_cover.jpeg" width="100%" alt="UMTAS Cover Image">
+</p>
 
 Welcome to the official wiki for the **UMTAS** project. This documentation serves as the single source of truth for our requirements, design, and development processes for COS 301.
 
